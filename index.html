@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paint Coverage Calculator - ERA | CODE X</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
+<header><span class="badge">Calculator</span><h1>Paint Coverage Calculator</h1><p>Work out exactly how much paint a room needs — walls, ceiling, doors, windows, coats, tin sizes and total cost.</p></header>
+<main class="card">
+<div class="grid">
+<div><label>Room length (m)</label><input type="number" id="len" value="4" min="0" step="0.1"></div>
+<div><label>Room width (m)</label><input type="number" id="wid" value="3.5" min="0" step="0.1"></div>
+<div><label>Wall height (m)</label><input type="number" id="hei" value="2.7" min="0" step="0.1"></div>
+<div><label>Doors</label><input type="number" id="doors" value="1" min="0" step="1"></div>
+<div><label>Windows</label><input type="number" id="wins" value="2" min="0" step="1"></div>
+<div><label>Coats</label><input type="number" id="coats" value="2" min="1" step="1"></div>
+<div><label>Coverage (m2 per litre)</label><input type="number" id="cov" value="10" min="1" step="0.5"></div>
+<div><label>Price per litre (Rs)</label><input type="number" id="price" value="900" min="0" step="10"></div>
+<div><label>Include ceiling</label><select id="ceil"><option value="0">No</option><option value="1">Yes</option></select></div>
+</div>
+<div class="row" style="margin-top:14px"><button class="acc" id="calcBtn">Calculate Paint</button></div>
+<p class="msg" id="msg"></p><div class="grid" id="result"></div>
+<p class="muted">Standard deductions: door 1.9 m2, window 1.5 m2. A 10 percent safety margin is added so you do not run dry mid-wall.</p></main><footer class="brand"><div>DEVELOPER : PROFESSOR | PARI</div><div>TEAM : ERA | FAMILY</div><a class="wa" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">&#9733; Join WhatsApp Channel</a></footer></div><script src="script.js"></script></body></html>
